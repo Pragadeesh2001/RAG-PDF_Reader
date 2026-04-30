@@ -1,0 +1,8 @@
+venv/
+.idea/
+__pycache__/
+*.pyc
+.env
+temp.pdf
+sample.pdf
+.cache/
